@@ -1,0 +1,19 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin/
+
+# Release keystore - NEVER commit
+*.jks
+*.keystore
+keystore.properties
+
+# Project instructions
+CLAUDE.md
